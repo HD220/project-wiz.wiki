@@ -14,13 +14,19 @@ código:
  - Xenova/deepseek-coder-1.3b-base
 
 drizzle
+
 better-sqlite3
+
 sqlite-vec (ou hnswlib-node)
+
 fts5
 
 graphology
+
 Tree-sitter
+
 simple-git
+
 Handlebars
 
 ```typescript
